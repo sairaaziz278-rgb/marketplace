@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "820582730140",
+    "project_id": "marketplaceapp-8b4b9",
+    "storage_bucket": "marketplaceapp-8b4b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820582730140:android:9f52f647bbbd8ce25b6059",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxlrdRUDrJ3aQtR-fgL5Kf2xHLDx7Oy90"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820582730140:android:238a92a16c8e82c05b6059",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxlrdRUDrJ3aQtR-fgL5Kf2xHLDx7Oy90"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
